@@ -1,0 +1,177 @@
+.contact {
+    padding: 100px 60px;
+}
+.contact-info {
+    @include  Display($items:center, $justify:space-between, $gap:36px);
+}
+.contact-info__list {
+    @include  Display($items:center, $justify:space-between, $gap:70px);
+}
+.contact-info__item {
+    @include TextStyle($FW:500, $FS:16px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.contact-info__btn {
+    @include BtnStyle($BC:$clr-green, $P:17px 26px , $BRAD:2px , $BC-clr:$clr-green );
+    @include TextStyle($FW:500, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    cursor: pointer;
+}
+.contacts-info__btn {
+    display: none;
+    cursor: pointer;
+}
+
+.contact-info__btn:hover{
+    background-color: transparent;
+    border: 1px solid $clr-green;
+    color: $clr-green;
+}
+
+.contacts-info__btn:hover{
+    background-color: transparent;
+    border: 1px solid $clr-green;
+    color: $clr-green;
+}
+ a:hover{
+    @include TextStyle($FW:900, $FS:16px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    border-bottom: 1px solid $clr-white;
+    transition: all 0.3s;
+}
+.contact-title{
+    @include TextStyle($FW:900, $FS:20px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.contact-box{
+   padding-top: 74px;
+    @include  Display($items:center, $justify:start, $gap:280px);
+}
+.contact-form {
+    @include  Display($items:start, $justify:start, $gap:20px);
+    flex-direction: column;
+}
+.contact-label{
+    @include  Display($items:center, $justify:start, $gap:20px);
+    flex-direction: column;
+}
+.contect-form__item {
+width: 383px;
+height: 26px;
+background-color: transparent;
+border: none;
+border-bottom: 1px solid $clr-gray;
+}
+.contact-accept {
+    @include  Display($items:center, $justify:space-between, $gap:6px);
+}
+.contact-accept > p{
+    @include TextStyle($FW:400, $FS:12px, $LH:100%, $LS:0px, $CLR:$clr-gray);
+}
+.contact-religion{
+    @include  Display($items:start, $justify:center, $gap:20px);
+    flex-direction: column;
+}
+.contact-religion > a{
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.contact-religion__title {
+    @include TextStyle($FW:700, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+
+}
+.contact-religion__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    width: 190px;
+
+}
+
+.contact-textarea__label {
+  position: relative;
+  display: inline-block;
+}
+
+.contact-textarea {
+  width: 383px;
+  height: 124px;
+  background-color: transparent;
+  border: 1px solid $clr-gray;
+  border-radius: 6px; 
+  resize: none;
+  padding: 20px 12px 10px;
+ @include TextStyle($FW:400, $FS:12px, $LH:100%, $LS:0px, $CLR:$clr-gray);
+  z-index: 1;
+}
+
+.contact-textarea__text {
+    @include TextStyle($FW:400, $FS:16px, $LH:100%, $LS:0px, $CLR:$clr-gray);
+  position: absolute;
+  top: -6px;
+  left: 16px;
+  background-color: #2f2f2f; // fon qora bo‘lsa, matn orqasida toza ko‘rinsin
+  padding: 0 4px;
+  transition: all 0.2s ease;
+  z-index: 2;
+
+}
+
+.contact-social {
+    @include  Display($items:center, $justify:center, $gap:15px);
+    
+}
+.contact-send__span{
+    @include  Display($items:center, $justify:center, $gap:24px);
+    @include TextStyle($FW:500, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+     margin-left: 250px;
+}
+
+
+
+
+@media(max-width:1000px){
+
+.contact-info__btn {
+    display: none;
+}
+.contacts-info__btn {
+    @include BtnStyle($BC:$clr-green, $P:17px 26px , $BRAD:2px , $BC-clr:$clr-green );
+    @include TextStyle($FW:500, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    display: block;
+}
+.contact-religion{
+   margin-left: 20px;
+}
+
+.contact-box{
+   padding-top: 74px;
+    @include  Display($items:center, $justify:start, $gap:10%);
+}
+}
+@media(max-width:900px){
+.contacts-info__list{
+    @include  Display($items:start, $justify:start, $gap:5px);
+    flex-direction:column;
+    padding-top: 20px;
+}
+.contact-info__list > a{
+    display: none;
+}
+.contact-info__btn {
+    display: block;
+}
+.contacts-info__btn {
+    display: none;
+}
+.contact-box{
+   padding-top: 74px;
+    @include  Display($items:start, $justify:start, $gap:77px);
+    flex-direction: column;
+}
+}
+@media(max-width:550px){
+    .contacts-info__btn {
+    @include BtnStyle($BC:$clr-green, $P:17px 26px , $BRAD:2px , $BC-clr:$clr-green );
+    @include TextStyle($FW:500, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    display: block;
+    margin: 0 auto;
+}
+.contact {
+    padding: 50px 10px;
+}
+
+}

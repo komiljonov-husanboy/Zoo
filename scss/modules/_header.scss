@@ -1,0 +1,52 @@
+.header {
+    padding: 30px 150px;
+    @include  Display($items:center, $justify:space-between, $gap:160px)
+
+}
+.header-list {
+    @include  Display($items:center, $justify:space-between, $gap:70px);
+}
+.header-list > a{
+    @include TextStyle($FW:500, $FS:16px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.header-list > a:hover{
+    @include TextStyle($FW:900, $FS:16px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    border-bottom: 1px solid $clr-white;
+    transition: all 0.3s;
+}
+.header-menu__span{
+    @include  Display($items:center, $justify:center, $gap:10px);
+    
+}
+.header-burger{
+    display: none;
+}
+@media(max-width:1217px){
+  .header-list {
+    @include  Display($items:center, $justify:space-between, $gap:70px);
+}  
+.header {
+    padding-top: 26px;
+    padding-left: 150px;
+    padding-right: 150px;
+    @include  Display($items:center, $justify:space-between, $gap:96px)
+}
+}
+@media(max-width:1141px){
+  .header-list {
+display: none;
+}  
+.header-burger{
+    display: block;
+}
+.header {
+    padding: 26px 20px;
+    @include  Display($items:center, $justify:space-between, $gap:96px)
+}
+}
+@media(max-width:350px){
+.header {
+    padding-left: 10px;
+    padding-right: 12px;
+}
+}

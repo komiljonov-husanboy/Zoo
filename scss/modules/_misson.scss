@@ -1,0 +1,45 @@
+.misson-section {
+    padding: 100px 10px;
+    background-color: $bg-gray;
+}
+.misson-list {
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap: 30px;
+}
+.mission-list__item {
+    @include  Display($items:center, $justify:space-between, $gap:15px);
+    text-align: start;
+     flex-direction: column;
+}
+.misson-item__title {
+    @include TextStyle($FW:900, $FS:20px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.misson-item__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    
+}
+@media(max-width:860px){
+   .misson-list {
+    display: grid;
+    grid-template-columns:1fr;
+    gap: 50px;
+} 
+.misson-item__text {
+    width: 60%;
+}
+}
+
+@media(max-width:860px){
+    .misson-section{
+        padding: 50px 0px;
+    }
+.misson-item__text {
+    width: 70%;
+}
+}
+
+@media(max-width:860px){
+.misson-item__text {
+    width: 95%;
+}}

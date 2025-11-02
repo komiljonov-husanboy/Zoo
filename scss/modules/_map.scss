@@ -1,0 +1,102 @@
+
+.map-section{
+    background-color: $bg-gray;
+    padding: 100px 0px;
+    position: relative;
+    z-index: -1;
+    
+}
+
+.map{
+    @include  Display($items:center, $justify:center , $gap:15px);
+    flex-direction: column;
+}
+.map-title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.map-box {
+    width: 436px;
+    height: 149px;
+    background-color: $bg-black;
+    @include  Display($items:center, $justify:center , $gap:15px);
+    border-radius: 8px;
+    position: absolute;
+    left: 16px;
+    top: 323px;
+}
+.map-box__span {
+ 
+    @include  Display($items:start, $justify:center , $gap:15px);
+    flex-direction: column;
+
+}
+.map-box_title {
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+
+}
+.map-box__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+
+}
+.map-bg__image{
+ width: 100%;
+ height: 498px;
+}
+.map-btn{
+    @include  BtnStyle($BC:$clr-green , $P: 12px 39px , $BRAD:3px ,$BC-clr:$clr-green);
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    @include  Display($items:center, $justify:space-between, $gap:5px);
+    cursor: pointer;
+    
+}
+.map-btn:hover{
+    background-color: transparent;
+    border: 1px solid $clr-green;
+    color: $clr-green;
+}
+@media(max-width:1108px){
+    
+.map-bg__image{
+ width: 100%;
+ height: 436px;
+}
+}
+
+@media(max-width:800px){
+    
+.map-bg__image{
+ width: 100%;
+ height: 400px;
+}
+}
+
+@media(max-width:700px){
+    
+.map-bg__image{
+ width: 100%;
+ height: 300px;
+}
+.map-box {
+    width: 436px;
+    height: 149px;
+    left: 16px;
+    top: 263px;
+}
+}
+
+@media(max-width:500px){
+    
+.map-bg__image{
+ width: 100%;
+ height: 250px;
+}
+.map-box {
+    width: 90%;
+    height: 129px;
+    left: 16px;
+    top: 263px;
+}
+.map-title {
+    @include TextStyle($FW:900, $FS:38px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+}

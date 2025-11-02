@@ -1,0 +1,59 @@
+.hero_section {
+    background-image: url(../images/hero_bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding-bottom: 273px;
+}
+.hero-title{
+    width: 793px;
+    padding-top: 206px;
+}
+.hero-title > h1 {
+    @include TextStyle($FW:900, $FS:89px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    padding-bottom: 37px;
+}
+.hero-btn{
+    @include  BtnStyle($BC:$clr-green , $P: 12px 39px , $BRAD:3px ,$BC-clr:$clr-green);
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    @include  Display($items:center, $justify:space-between, $gap:5px);
+    cursor: pointer;
+}
+.hero-btn:hover{
+    background-color: transparent;
+    border: 1px solid $clr-green;
+    color: $clr-green;
+}
+.hero-social {
+    @include  Display($items:center, $justify:center, $gap:15px);
+    flex-direction: column;
+    position: absolute;
+    right: 54px;
+    bottom: 54px;
+}
+
+@media(max-width:944px){
+    .hero-title > h1 {
+    @include TextStyle($FW:900, $FS:64px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    padding-bottom: 30px;
+}
+.hero-title{
+    width: 599px;
+    padding-top: 128px;
+}
+}
+
+@media(max-width:944px){
+    .hero-title > h1 {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    padding-bottom: 15px;
+}
+.hero-title{
+    width: 100%;
+    padding-top: 92px;
+}
+.hero-social{
+    display: none;
+}
+}

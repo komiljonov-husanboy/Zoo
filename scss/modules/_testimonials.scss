@@ -1,0 +1,64 @@
+.testimonials-section{
+
+    padding-top: 100px;
+    padding-bottom: 164px;
+}
+.testimonials-title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    padding-bottom: 50px;
+    text-align: center;
+}
+.testimonials-list {
+
+    @include  Display($items:center, $justify:space-between, $gap:17px);
+}
+.testimonials-list__item {
+    width: 585px;
+    height: 310px;
+    background-color: $bg-gray;
+    @include  Display($items:center, $justify:center, $gap:17px);
+    flex-direction: column;
+    border-radius: 5px;
+}
+.testimonials-item__title {
+    @include TextStyle($FW:900, $FS:20px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.testimonials-item__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    width: 75%;
+}
+  .testimonials-list .testimonials-list__item:last-child {
+display: none;
+}
+.testimonials-item__btn{
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    @include BtnStyle($BC:$clr-green, $P:18px 88px , $BRAD:2px , $BC-clr:$clr-green );
+}
+.testimonials-btn{
+    @include  Display($items:center, $justify:center, $gap:0px);
+    padding-top: 45px;
+}
+.testimonials-item__btn:hover{
+    background-color: transparent;
+    border: 1px solid $clr-green;
+    color: $clr-green;
+}
+
+@media(max-width:800px){
+    .testimonials-list .testimonials-list__item:first-child{
+        display: none;
+    }
+    .testimonials-list {
+    @include  Display($items:center, $justify:center, $gap:17px);
+}
+  
+}
+
+@media(max-width:500px){
+    .testimonials-list .testimonials-list__item:nth-child(2) {
+display: none;
+}
+  .testimonials-list .testimonials-list__item:last-child {
+    @include  Display($items:center, $justify:center, $gap:17px);
+}
+}

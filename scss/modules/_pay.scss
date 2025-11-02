@@ -1,0 +1,86 @@
+.pay-section {
+    padding: 100px 0px;
+    background-color: $bg-gray
+}
+
+.pay-box {
+    @include  Display($items:center, $justify:center, $gap:30px);
+    flex-direction: column;
+}
+.pay-box__title {
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.pay-box__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.pay-list {
+    padding-top: 100px;
+    padding-bottom: 50px;
+    @include  Display($items:center, $justify:space-between, $gap:35px);
+}
+.pay-list__item {
+    width: 245px;
+    height: 245px;
+    border-radius: 50%;
+    border: 1px solid $clr-green;
+    @include  Display($items:center, $justify:center, $gap:18px);
+    flex-direction: column;
+
+}
+
+.pay-item__text {
+    @include TextStyle($FW:900, $FS:20px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.pay-item__btn {
+    @include TextStyle($FW:900, $FS:18px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    @include BtnStyle($BC:$clr-green, $P:18px 88px , $BRAD:2px , $BC-clr:$clr-green );
+}
+
+.pay-item__btn:hover{
+    background-color: transparent;
+    border: 1px solid $clr-green;
+    color: $clr-green;
+}
+.pay-arrow__bottom{
+    display: none;
+}
+
+@media(max-width:1100px){
+    .pay-item__img{
+    width: 48px;
+}
+.pay-list {
+    padding-top: 50px;
+    padding-bottom: 60px;
+    @include  Display($items:center, $justify:space-between, $gap:17px);
+}
+}
+
+
+@media(max-width:900px){
+    .pay-item__img{
+        display: none;
+}
+.pay-list { 
+    padding-top: 32px;
+    padding-bottom: 50px;
+    @include  Display($items:center, $justify:center, $gap:30px);
+    flex-direction: column;
+}
+.pay-arrow__bottom{
+    display: block;
+}
+
+}
+@media(max-width:450px){
+    .pay-box__title {
+    @include TextStyle($FW:900, $FS:36px, $LH:100%, $LS:0px, $CLR:$clr-white);
+}
+.pay-box__text {
+display: none;
+}
+.pay-list { 
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+}

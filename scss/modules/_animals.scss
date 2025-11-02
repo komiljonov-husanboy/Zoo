@@ -1,0 +1,120 @@
+.animals-section{
+   padding-top: 100px;
+   padding-bottom: 140px;
+}
+
+
+.animals-title{
+    @include TextStyle($FW:900, $FS:48px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    text-align: center;
+}
+// Slider
+
+ .swiper {
+      width: 100%;
+      height: 100%;
+    }
+    .swip{
+        position: relative;
+  padding-top: 35px;
+  padding-bottom: 65px;
+    }
+
+    .swiper-slide {
+        @include  Display($items:center, $justify:center, $gap:0px);
+        @include background-image($color: #444, $url:"../../images/swiperimg1.jpg");
+        width: 278px;
+        height: 399px;
+        text-align: center;
+        font-size: 18px;
+        border-radius: 10px;
+    position: relative;
+
+    }
+.swiper-slide:nth-child(2) {
+  background-image: url("../../images/swiperimg2.jpg");
+}
+.swiper-slide:nth-child(3) {
+  background-image: url("../../images/swiperimg3.jpg");
+}
+.swiper-slide:nth-child(4) {
+  background-image: url("../../images/swiperimg4.jpg");
+}
+  
+.swiper-btn__next{
+    width: 30px;
+    height: 30px;
+    color: white !important;
+    width: 30px !important;
+    height: 30px !important;
+ position: absolute;
+ right: -50px !important;
+}
+.swiper-btn__prev{
+    width: 30px;
+    height: 30px;
+    color: white !important;
+    width: 30px !important;
+    height: 30px !important;
+ position: absolute;
+ left: -50px !important;
+}
+ 
+
+    .swiper {
+      width: 100%;
+      height: 400px;
+      margin: 20px auto;
+    }
+
+    .append-buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .animals-swiper {
+    @include  Display($items:start, $justify:center, $gap:18px);
+    flex-direction: column;
+    text-align: start;
+     position: absolute;
+    bottom:48px;
+    left: 22px;
+   opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+.swiper-slide:hover .animals-swiper {
+  opacity: 1;
+  visibility: visible;
+}
+.animals-swiper__text {
+    @include TextStyle($FW:400, $FS:14px, $LH:100%, $LS:0px, $CLR:$clr-white);
+   width: 70%;
+}
+.animal-swiper__span {
+    @include  Display($items:center, $justify:center, $gap:18px);
+   
+}
+.animals-swiper__spanimg{
+    @include TextStyle($FW:500, $FS:12px, $LH:100%, $LS:0px, $CLR:$clr-white);
+    @include  Display($items:center, $justify:space-between, $gap:3px);
+}
+.animals-swiper__spanimg:hover {
+    @include TextStyle($FW:500, $FS:12px, $LH:100%, $LS:0px, $CLR:$clr-green);
+}
+    // end slider
+    
+    @media(max-width:1000px){
+  .swiper-btn__next{
+    display: none !important;
+  }
+  .swiper-btn__prev{
+    display: none !important;
+  }
+    }
+      @media(max-width:600px){
+ .animals-title{
+    @include TextStyle($FW:900, $FS:36px, $LH:100%, $LS:0px, $CLR:$clr-white);
+
+ }
+    }

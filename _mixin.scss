@@ -1,0 +1,37 @@
+@mixin Display($items, $justify, $gap) {
+    display: flex;
+    align-items: $items;
+    justify-content: $justify;
+    gap: $gap;
+}
+
+@mixin TextStyle($FW, $FS, $LH, $LS, $CLR) {
+    font-weight: $FW;
+    font-size: $FS;
+    line-height: $LH;
+    letter-spacing: $LS;
+    color: $CLR;
+}
+
+@mixin BtnStyle($BC, $P , $BRAD,$BC-clr ) {
+    padding: $P;
+    border: 2px solid $BC;
+    border-radius: $BRAD;
+    background-color: $BC-clr;
+    transition: all 0.3s;
+}
+
+@mixin Line($BC, $MB){
+    display: inline-block;
+    width: 50px;
+    height: 4px;
+    background-color:$BC;
+    margin-bottom: $MB;
+}
+     @mixin background-image($color, $url) {
+  background: $color;
+  background-image: url($url);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
